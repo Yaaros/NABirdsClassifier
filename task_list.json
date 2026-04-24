@@ -1,0 +1,23 @@
+[
+  {
+    "name": "yolov8s_native_aug",
+    "yaml": "yaml/yolov8s.yaml",
+    "weights": "yolov8s.pt",
+    "label_smooth": false,
+    "custom_aug": true
+  },
+  {
+    "name": "yolov8s_native_ls",
+    "yaml": "yaml/yolov8s.yaml",
+    "weights": "yolov8s.pt",
+    "label_smooth": true,
+    "custom_aug": false
+  },
+  {
+    "name": "yolov8s_native_ls_aug",
+    "yaml": "yaml/yolov8s.yaml",
+    "weights": "yolov8s.pt",
+    "label_smooth": true,
+    "custom_aug": true
+  }
+]
